@@ -4,7 +4,7 @@
 
 **True P2P Messenger - No Servers, No Compromises**
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 [![P2P](https://img.shields.io/badge/architecture-P2P-green.svg)]()
 [![No Servers](https://img.shields.io/badge/servers-none-red.svg)]()
 
@@ -198,7 +198,7 @@ See [DEVELOPMENT.md](DEVELOPMENT.md) for setup.
 
 ## 📄 License
 
-MIT License - see [LICENSE](LICENSE)
+Licensed under the [GNU Affero General Public License v3.0](LICENSE), copyright (c) 2026 Anton Bazhenov.
 
 ---
 

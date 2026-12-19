@@ -4,7 +4,7 @@ version = "0.3.0"
 edition = "2024"
 authors = ["Pure2P Team"]
 description = "A pure peer-to-peer messaging system with cross-platform support"
-license = "MIT OR Apache-2.0"
+license = "AGPL-3.0-only"
 repository = "https://github.com/Anton4ikk/pure2p"
 
 [lib]
